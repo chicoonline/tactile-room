@@ -70,7 +70,7 @@ Each version is kept as it was, so the development can be compared. Reasons for 
 
 ## 1.9 · 12 Nov 2026
 
-- **Feedback form at the end of the page** (Chico, 12 Nov: in case no blind testers can meet before the OceanX deadline, people should be able to try it online and answer). Nine short questions in the visitor's language, all optional except the agreement; large targets, a label on every field, no grids or sliders. A "Tell me how it went" link in the side panel leads to it.
+- **Feedback form at the end of the page** (Chico, 12 Nov: in case no blind testers can meet before the deadline, people should be able to try it online and answer). Nine short questions in the visitor's language, all optional except the agreement; large targets, a label on every field, no grids or sliders. A "Tell me how it went" link in the side panel leads to it.
 - **The first question asks how people describe themselves** (blind, partially sighted, sighted, prefer not to say), not how much they see (Chico: that can feel offensive).
 - **Consent:** nothing is sent without ticking the agreement; a second box, unticked by default, adds anonymous details about the visit (device, system, browser, how long, how they explored, landmarks found, settings). No names asked; the privacy note says where answers go.
 - Answers go to a Google Sheet in Chico's account through a small Google Apps Script (`docs/feedback-receiver.gs`). The form stays hidden until `room.json` has the script's address (`feedback.endpoint`).

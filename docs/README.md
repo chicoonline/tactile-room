@@ -18,7 +18,7 @@
 - Keep layout changes within the accessibility rules the page already meets: reading text no wider than about 80 characters a line, contrast of 4.5:1 or more for text, touch targets of at least 44 px.
 - Add a line to `CHANGELOG.md` saying what you changed, so the record stays complete.
 
-Built 5 Nov 2026 for the OceanX Immersive Media application (cutoff 18 Nov, 05:59 Berlin).
+Built 5 Nov 2026.
 Since 1.6 the page shows only your scanned shell (12 Nov). What's left is yours: the description, the facts on the label (species once checked, where and when you found it, its size), the sound tuning, more landmarks if you want them, and the test with people.
 
 ## What's in this folder
@@ -32,7 +32,7 @@ Since 1.6 the page shows only your scanned shell (12 Nov). What's left is yours:
 | `fonts/`            | The three fonts and their licences (SIL Open Font License).                                                                                                                                                                                        |
 | `versions/`         | Every earlier version, exactly as it was.                                                                                                                                                                                                          |
 | `CHANGELOG.md`      | What changed in each version, and why.                                                                                                                                                                                                             |
-| `docs/`             | The public copy of the project report (without testers' details, benefits or the exact place of the find; the full report stays in your Project), this guide, and `feedback-receiver.gs` (the script that puts form answers in your Google Sheet). |
+| `docs/`             | This guide, and `feedback-receiver.gs` (the script that puts form answers in your Google Sheet). |
 | `CNAME`             | Tells GitHub Pages to answer at tactileroom.chicomorais.com. Don't delete it.                                                                                                                                                                      |
 
 This build guide lives in the Claude Project (`projects/tactile-room-build-guide.md`).

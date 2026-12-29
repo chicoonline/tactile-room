@@ -2,6 +2,16 @@
 
 Each version is kept as it was, so the development can be compared. Reasons for each change are in the project report (`projects/tactile-room-project-report.md` in the Project).
 
+## 1.17 · 28 Dec 2026
+
+- **Lighter on phones** (a friend's Samsung Galaxy S21: "extremely lagged"). On touch screens the sound trace has no glow (it took about five sixths of the trace's drawing time) and the panels are solid instead of blurred glass. Everywhere, the page's colours are read once instead of about 23 times per picture, and the room draws at most 60 pictures a second; on 120 Hz screens it was drawing 120. On computers it looks the same as before.
+- **The picture adapts.** If a phone still can't keep up, the 3D picture gets less sharp, in up to three steps, so the sound stays with the finger.
+- **Vibration pulses finish.** A new ridge used to cut off the pulse before it: in a scripted 8-second drag, 122 of 209 pulses. Now 3 of 99.
+- **iPhone: exploring from the edge of the screen shouldn't leave the page.** In the test video with eyes closed (IMG_7953), the finger slid from the left edge and Safari went back to the page before. Still to be confirmed on an iPhone.
+- **Speed check for testers:** add `?speed=1` to the address to see pictures per second, sharpness and graphics chip.
+- Checked with a scripted finger in desktop Chrome, set up like a phone. Not yet checked on a real S21.
+- 1.16 saved in `versions/v1.16-2026-11-16/`.
+
 ## 1.16 · 16 Nov 2026
 
 - **"Chico Morais" in the credits links to https://portfolio.chicomorais.com** (Chico: there was nowhere on the page linking to his website). Same tab, in EN, PT and DE; the rest of the credits line is unchanged. Set in `room.json` under `author` (name and address), so it can change without touching the page.
